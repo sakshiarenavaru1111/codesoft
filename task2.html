@@ -1,0 +1,87 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Landing Page</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Build Stunning Landing Pages</h1>
+            <p>
+                A landing page project helps beginners practice HTML and CSS skills while creating
+                beautiful, responsive, and user-friendly designs.
+            </p>
+            <button onclick="showAlert()">Get Started</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Coding Image">
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="card" onclick="changeCard(this)">
+            <h2>Creative Design</h2>
+            <p>Use colors, layouts, and sections beautifully.</p>
+        </div>
+        <div class="card" onclick="changeCard(this)">
+            <h2>Responsive Layout</h2>
+            <p>Looks good on all devices.</p>
+        </div>
+        <div class="card" onclick="changeCard(this)">
+            <h2>Interactive UI</h2>
+            <p>Add hover effects and smooth transitions.</p>
+        </div>
+    </section>
+
+    <section class="newsletter" id="contact">
+        <h2>Subscribe for Updates</h2>
+        <input type="email" id="email" placeholder="Enter your email">
+        <button onclick="subscribeUser()">Subscribe</button>
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 MyBrand | Designed with creativity</p>
+    </footer>
+
+    <script>
+        function showAlert() {
+            alert("Welcome! Start your web development journey.");
+        }
+
+        function subscribeUser() {
+            let email = document.getElementById("email").value;
+            let message = document.getElementById("message");
+
+            if (email === "") {
+                message.innerHTML = "Please enter your email.";
+                message.style.color = "red";
+            } else {
+                message.innerHTML = "Thanks for subscribing!";
+                message.style.color = "lightgreen";
+            }
+        }
+
+        function changeCard(card) {
+            card.querySelector("p").innerHTML = "You clicked this card! Interactive feature added.";
+        }
+    </script>
+
+</body>
+</html>
+
